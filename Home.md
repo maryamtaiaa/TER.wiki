@@ -1,1 +1,1 @@
-Welcome to the TER wiki!
+[https://www.lebigdata.fr/data-mining-definition-exemples]
