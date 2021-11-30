@@ -6,3 +6,4 @@ https://arxiv.org/pdf/1802.02871.pdf
 https://towardsdatascience.com/machine-learning-for-streaming-data-with-creme-dacf5fb469df
 https://arxiv.org/pdf/2012.04740.pdf
 https://arxiv.org/pdf/1802.05872.pdf
+https://www.researchgate.net/publication/262287657_Batch-Incremental_versus_Instance-Incremental_Learning_in_Dynamic_and_Evolving_Data
